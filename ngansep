@@ -1,0 +1,31 @@
+#include <stdio.h>
+//loi goi ham 
+void l();
+void C();
+void B();
+void A();
+void D();
+void l(){
+printf("hello\n");
+}
+void C(){
+printf("C\n");
+
+}
+void B(){
+printf("B\n");
+C();
+}
+void A(){
+printf("A\n");
+B();
+}
+void D(){
+printf("D\n");
+A();
+}
+int main(){
+D();
+l();
+return 0;
+}
